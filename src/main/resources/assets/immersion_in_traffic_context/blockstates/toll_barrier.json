@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "immersion_in_traffic_context:block/toll_barrier",
+      "y": 0
+    },
+    "facing=south": {
+      "model": "immersion_in_traffic_context:block/toll_barrier",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "immersion_in_traffic_context:block/toll_barrier",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "immersion_in_traffic_context:block/toll_barrier",
+      "y": 270
+    }
+  }
+}

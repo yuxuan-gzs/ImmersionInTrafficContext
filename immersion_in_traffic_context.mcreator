@@ -6782,7 +6782,7 @@
           "src/main/resources/assets/immersion_in_traffic_context/models/item/wrench.json"
         ]
       },
-      "path": "~/Traffic light"
+      "path": "~/1"
     },
     {
       "name": "Jei2",
@@ -6896,6 +6896,136 @@
           "src/main/resources/data/immersion_in_traffic_context/advancement/recipes/book.json"
         ]
       }
+    },
+    {
+      "name": "TollBarrier",
+      "type": "block",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "toll_barrier",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/block/TollBarrierBlock.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/block/entity/TollBarrierBlockEntity.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/client/renderer/TollBarrierRenderer.java",
+          "src/main/resources/assets/immersion_in_traffic_context/blockstates/toll_barrier.json",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier.json",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier_post.obj",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier_post.mtl",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier_arm.json",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier_arm.obj",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier_arm.mtl",
+          "src/main/resources/assets/immersion_in_traffic_context/models/item/toll_barrier.json",
+          "src/main/resources/assets/immersion_in_traffic_context/textures/block/toll_barrier_post.png",
+          "src/main/resources/assets/immersion_in_traffic_context/textures/block/toll_barrier_arm.png",
+          "src/main/resources/assets/immersion_in_traffic_context/textures/item/toll_barrier.png",
+          "src/main/resources/data/immersion_in_traffic_context/loot_table/blocks/toll_barrier.json"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "ETCExchangeGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "etc_exchange_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/world/inventory/ETCExchangeGUIMenu.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/client/gui/ETCExchangeGUIScreen.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/network/ETCExchangeButtonMessage.java",
+          "src/main/resources/assets/immersion_in_traffic_context/textures/screens/etc_exchange_gui.png"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "ETC",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "etc",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/item/ETCItem.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/item/ETCData.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/ETCTollLogic.java",
+          "src/main/resources/assets/immersion_in_traffic_context/models/item/etc.json",
+          "src/main/resources/assets/immersion_in_traffic_context/textures/item/etc.png"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "TollBarrierConfigGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "toll_barrier_config_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/world/inventory/TollBarrierConfigGUIMenu.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/client/gui/TollBarrierConfigGUIScreen.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/network/TollBarrierConfigButtonMessage.java",
+          "src/main/resources/assets/immersion_in_traffic_context/textures/screens/toll_barrier_config_gui.png"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "ETCExchangeButton",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/ETCExchangeButtonProcedure.java",
+          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/ETCExchangeLogic.java"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "TollBarrierConfigSave",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/TollBarrierConfigSaveProcedure.java"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "TollBarrierArm",
+      "type": "block",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "toll_barrier_arm",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/block/TollBarrierArmBlock.java",
+          "src/main/resources/assets/immersion_in_traffic_context/blockstates/toll_barrier_arm.json",
+          "src/main/resources/assets/immersion_in_traffic_context/models/block/toll_barrier_arm_segment.json"
+        ]
+      },
+      "path": "~/toolbarrier"
+    },
+    {
+      "name": "WrenchYouJiFangKuaiShiFangKuaiDeWeiZhi",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrench_you_ji_fang_kuai_shi_fang_kuai_de_wei_zhi",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/WrenchYouJiFangKuaiShiFangKuaiDeWeiZhiProcedure.java"
+        ]
+      },
+      "path": "~/1"
     }
   ],
   "variable_elements": [
@@ -6921,12 +7051,13 @@
       "~Hammer@CUSTOM:Hammer"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~TrafficLights@CUSTOM:TrafficLights",
+      "~TollBarrier@CUSTOM:TollBarrier",
       "~AsphaltMixingPlant@CUSTOM:AsphaltMixingPlant",
       "~InclinedWhiteConcreteHalfBrick@CUSTOM:InclinedWhiteConcreteHalfBrick",
       "~WhiteConcreteStonePillar@CUSTOM:WhiteConcreteStonePillar",
       "~GrayConcreteStonePillar@CUSTOM:GrayConcreteStonePillar",
       "~InclinedGrayConcreteHalfBrick@CUSTOM:InclinedGrayConcreteHalfBrick",
-      "~TrafficLights@CUSTOM:TrafficLights",
       "~IndustrialFurnace@CUSTOM:IndustrialFurnace",
       "~WhiteConcreteHalfBrick@CUSTOM:WhiteConcreteHalfBrick",
       "~TrafficSignalPoleIAndII@CUSTOM:TrafficSignalPoleIAndII",
@@ -6953,10 +7084,10 @@
       "~RoughAsphaltBlock@CUSTOM:RoughAsphaltBlock"
     ],
     "BLOCKS:minecraft:needs_iron_tool": [
+      "~TrafficLights@CUSTOM:TrafficLights",
       "~AsphaltMixingPlant@CUSTOM:AsphaltMixingPlant",
       "~WhiteConcreteStonePillar@CUSTOM:WhiteConcreteStonePillar",
       "~GrayConcreteStonePillar@CUSTOM:GrayConcreteStonePillar",
-      "~TrafficLights@CUSTOM:TrafficLights",
       "~IndustrialFurnace@CUSTOM:IndustrialFurnace",
       "~TrafficSignalPoleIAndII@CUSTOM:TrafficSignalPoleIAndII",
       "~TrafficSignalPoleII@CUSTOM:TrafficSignalPoleII",
@@ -6999,6 +7130,9 @@
     ],
     "ITEMS:minecraft:meat": [
       "~CannedFishMain@CUSTOM:CannedFishMain"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~TollBarrier@CUSTOM:TollBarrier"
     ]
   },
   "tab_element_order": {
@@ -7060,7 +7194,9 @@
       "TrafficSignalPoleIAndII",
       "SimpleCircuitComponents",
       "WhiteConcreteHalfBrick",
-      "Wrench"
+      "Wrench",
+      "TollBarrier",
+      "ETC"
     ]
   },
   "language_map": {
@@ -7235,7 +7371,45 @@
       "gui.immersion_in_traffic_context.itc_4.label_open_the_configuration": "open the configuration",
       "gui.immersion_in_traffic_context.itc_4.label_interface_hold_a_hammer": "interface, hold a hammer ",
       "block.immersion_in_traffic_context.white_concrete_half_brick": "White Concrete Half Brick",
-      "item.immersion_in_traffic_context.wrench": "Wrench"
+      "item.immersion_in_traffic_context.wrench": "Wrench",
+      "block.immersion_in_traffic_context.toll_barrier": "Toll Barrier",
+      "item.immersion_in_traffic_context.etc": "ETC",
+      "item.immersion_in_traffic_context.etc.balance": "Balance: ￥%s",
+      "item.immersion_in_traffic_context.etc.state_outside": "Status: waiting for an entry barrier",
+      "item.immersion_in_traffic_context.etc.state_inside": "Status: driving inside a toll section",
+      "item.immersion_in_traffic_context.etc.usage": "Right-click the air to exchange, right-click a barrier to pass",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_title": "ETC Exchange",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_balance": "Balance: ￥%s",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_desc1": "One click exchanges one item for money.",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_desc2": "Any kind of log counts as ￥0.10.",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_desc3": "The balance pays the barrier toll.",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_inventory": "Inventory",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_emerald": "Emerald ￥60",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_diamond": "Diamond ￥55",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_netherite_ingot": "Netherite ￥230",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_coal": "Coal ￥0.5",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_iron_ingot": "Iron Ingot ￥22",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_gold_ingot": "Gold Ingot ￥50",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_copper_ingot": "Copper Ingot ￥17",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_log": "Log ￥0.1",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_title": "Toll Barrier Settings",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_duration": "Open time (seconds)",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_price": "Price per block (￥)",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_hint": "1 - 3600",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.button_save": "Save",
+      "message.immersion_in_traffic_context.etc.entered": "Entry recorded at %s, arm open for %s s, no charge this time",
+      "message.immersion_in_traffic_context.etc.paid": "Toll ￥%s (distance %s blocks x ￥%s \u003d ￥%s, time %s s \u003d ￥%s), balance ￥%s",
+      "message.immersion_in_traffic_context.etc.insufficient": "Not enough money: ￥%s needed, the card holds ￥%s",
+      "message.immersion_in_traffic_context.etc.samebarrier": "Cannot settle at the same barrier, drive to another one",
+      "message.immersion_in_traffic_context.etc.norecord": "No entry record on this ETC, status was reset",
+      "message.immersion_in_traffic_context.etc.exchanged": "Exchanged %s for ￥%s, balance ￥%s",
+      "message.immersion_in_traffic_context.etc.noitem": "No %s in the inventory",
+      "message.immersion_in_traffic_context.config.saved": "Saved: %s s open time, ￥%s per block, arm %s blocks",
+      "block.immersion_in_traffic_context.toll_barrier_arm": "Toll Barrier Arm Segment",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length": "Arm length (blocks)",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length_hint": "1.0 - 7.0",
+      "raffic_lights_block_meiyoujihuoshi": "Initialize the state using Wrench.",
+      "block.immersion_in_traffic_context.traffic_lights_block_cswcshi": "Initialization successful."
     },
     "zh_cn": {
       "item.immersion_in_traffic_context.asphalt": "沥青",
@@ -7408,7 +7582,45 @@
       "gui.immersion_in_traffic_context.itc_4.label_open_the_configuration": "",
       "gui.immersion_in_traffic_context.itc_4.label_interface_hold_a_hammer": "要手持锤子右键。",
       "block.immersion_in_traffic_context.white_concrete_half_brick": "白色混凝土半砖",
-      "item.immersion_in_traffic_context.wrench": "扳手"
+      "item.immersion_in_traffic_context.wrench": "扳手",
+      "block.immersion_in_traffic_context.toll_barrier": "收费站升降杆",
+      "item.immersion_in_traffic_context.etc": "ETC",
+      "item.immersion_in_traffic_context.etc.balance": "余额：￥%s",
+      "item.immersion_in_traffic_context.etc.state_outside": "状态：等待入口升降杆",
+      "item.immersion_in_traffic_context.etc.state_inside": "状态：已驶入收费路段",
+      "item.immersion_in_traffic_context.etc.usage": "对空气右键兑换，对升降杆右键通行",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_title": "ETC 兑换",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_balance": "余额：￥%s",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_desc1": "每次点击兑换 1 个材料，金额计入余额。",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_desc2": "任意品种原木均按 ￥0.10 兑换。",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_desc3": "余额用于支付升降杆通行费。",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.label_inventory": "物品栏",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_emerald": "绿宝石 ￥60",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_diamond": "钻石 ￥55",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_netherite_ingot": "下界合金锭 ￥230",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_coal": "煤炭 ￥0.5",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_iron_ingot": "铁锭 ￥22",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_gold_ingot": "金锭 ￥50",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_copper_ingot": "铜锭 ￥17",
+      "gui.immersion_in_traffic_context.etc_exchange_gui.button_log": "原木 ￥0.1",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_title": "升降杆参数设置",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_duration": "开杆时长（秒）",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_price": "距离单价（￥/格）",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_hint": "1 ~ 3600",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.button_save": "保存",
+      "message.immersion_in_traffic_context.etc.entered": "已记录入口 %s，开杆 %s 秒，本次不扣费",
+      "message.immersion_in_traffic_context.etc.paid": "通行费 ￥%s（距离 %s 格 × ￥%s \u003d ￥%s，时长 %s 秒 \u003d ￥%s），余额 ￥%s",
+      "message.immersion_in_traffic_context.etc.insufficient": "余额不足：本次需 ￥%s，卡内 ￥%s",
+      "message.immersion_in_traffic_context.etc.samebarrier": "不能在同一根升降杆结算，请驶向另一根",
+      "message.immersion_in_traffic_context.etc.norecord": "ETC 中没有入口记录，状态已重置",
+      "message.immersion_in_traffic_context.etc.exchanged": "%s 兑换成功 + ￥%s，余额 ￥%s",
+      "message.immersion_in_traffic_context.etc.noitem": "背包里没有 %s",
+      "message.immersion_in_traffic_context.config.saved": "已保存：开杆 %s 秒，单价 ￥%s/格，杆长 %s 格",
+      "block.immersion_in_traffic_context.toll_barrier_arm": "升降杆臂段",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length": "杆长（格）",
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length_hint": "1.0 ~ 7.0",
+      "raffic_lights_block_meiyoujihuoshi": "使用扳手初始化状态",
+      "block.immersion_in_traffic_context.traffic_lights_block_cswcshi": "初始化成功"
     }
   },
   "metadata": {
@@ -7482,13 +7694,21 @@
       {
         "name": "JEI",
         "children": []
+      },
+      {
+        "name": "1",
+        "children": []
+      },
+      {
+        "name": "toolbarrier",
+        "children": []
       }
     ]
   },
   "workspaceSettings": {
     "modid": "immersion_in_traffic_context",
     "modName": "ImmersionInTrafficContext",
-    "version": "1.21.1.4.0.1",
+    "version": "1.21.1.4.1.1",
     "description": "Adds customizable barriers \u0026 asphalt roads (+30% speed!). Design unique streets, works with/without Ultimate Car Mod. Survival recipes included. Build realistic traffic systems!",
     "author": "yuxuan",
     "websiteURL": "https://center.mcmod.cn/1095763/#/home/",

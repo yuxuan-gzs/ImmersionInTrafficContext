@@ -19,7 +19,6 @@ import net.minecraft.core.BlockPos;
 import net.mcreator.immersionintrafficcontext.world.inventory.TrafficLightMenu;
 import net.mcreator.immersionintrafficcontext.init.ImmersionInTrafficContextModMenus;
 import net.mcreator.immersionintrafficcontext.init.ImmersionInTrafficContextModItems;
-import net.mcreator.immersionintrafficcontext.ImmersionInTrafficContextMod;
 
 import io.netty.buffer.Unpooled;
 
@@ -55,7 +54,10 @@ public class TrafficLightsShuBiaoYouJianDanJiFangKuaiShiProcedure {
 				if (entity instanceof Player _player && _player.containerMenu instanceof ImmersionInTrafficContextModMenus.MenuAccessor _menu)
 					_menu.sendMenuStateUpdate(_player, 0, "yell", (getBlockNBTString(world, BlockPos.containing(x, y, z), "yell1")), true);
 			} else {
-				ImmersionInTrafficContextMod.LOGGER.info("Wrench\uFF01");
+				if (entity instanceof ServerPlayer player) {// 2. 构建消息组件（Component.literal 是最基础的文本组件）
+					Component message = Component.translatable("block.immersion_in_traffic_context.traffic_lights_block_meiyoujihuoshi");
+					player.sendSystemMessage(message);
+				}
 			}
 		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ImmersionInTrafficContextModItems.WRENCH.get()) {
 			if (!world.isClientSide()) {
@@ -70,6 +72,10 @@ public class TrafficLightsShuBiaoYouJianDanJiFangKuaiShiProcedure {
 				}
 				if (world instanceof Level _level)
 					_level.sendBlockUpdated(_bp, _bs, _bs, 3);
+			}
+			if (entity instanceof ServerPlayer player) {// 2. 构建消息组件（Component.literal 是最基础的文本组件）
+				Component message = Component.translatable("block.immersion_in_traffic_context.traffic_lights_block_cswcshi");
+				player.sendSystemMessage(message);
 			}
 		}
 	}

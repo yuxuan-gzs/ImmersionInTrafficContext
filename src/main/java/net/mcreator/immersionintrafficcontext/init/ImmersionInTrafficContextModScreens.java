@@ -24,6 +24,8 @@ public class ImmersionInTrafficContextModScreens {
 		event.register(ImmersionInTrafficContextModMenus.ITC_3.get(), Itc3Screen::new);
 		event.register(ImmersionInTrafficContextModMenus.TRAFFIC_LIGHT.get(), TrafficLightScreen::new);
 		event.register(ImmersionInTrafficContextModMenus.ITC_4.get(), Itc4Screen::new);
+		event.register(ImmersionInTrafficContextModMenus.ETC_EXCHANGE_GUI.get(), ETCExchangeGUIScreen::new);
+		event.register(ImmersionInTrafficContextModMenus.TOLL_BARRIER_CONFIG_GUI.get(), TollBarrierConfigGUIScreen::new);
 	}
 
 	public interface ScreenAccessor {

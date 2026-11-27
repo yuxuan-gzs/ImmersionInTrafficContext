@@ -2,7 +2,8 @@ pluginManagement {
     repositories {
         mavenLocal()
         gradlePluginPortal()
-        maven { url = 'https://maven.neoforged.net/releases' }
+        // 将原来的 maven.neoforged.net 替换为 forgecdn 镜像
+        maven { url = 'https://neoforged.forgecdn.net/releases' }
     }
 }
 

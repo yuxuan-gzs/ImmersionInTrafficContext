@@ -1,0 +1,236 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 176,
+    "height": 239,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_title",
+          "text": {
+            "fixedValue": "ETC Exchange"
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_balance",
+          "text": {
+            "fixedValue": "Balance: ￥0.00"
+          },
+          "color": {
+            "value": -13421569,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 54,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_desc1",
+          "text": {
+            "fixedValue": "One click exchanges one item for money."
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_desc2",
+          "text": {
+            "fixedValue": "Any kind of log counts as ￥0.10."
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 159,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_desc3",
+          "text": {
+            "fixedValue": "The balance pays the toll barrier fee."
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 169,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_inventory",
+          "text": {
+            "fixedValue": "Inventory"
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 181,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_emerald",
+          "text": "Emerald ￥60",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 138,
+          "y": 71,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_diamond",
+          "text": "Diamond ￥55",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 222,
+          "y": 71,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_netherite_ingot",
+          "text": "Netherite Ingot ￥230",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 138,
+          "y": 89,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_coal",
+          "text": "Coal ￥0.5",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 222,
+          "y": 89,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_iron_ingot",
+          "text": "Iron Ingot ￥22",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 138,
+          "y": 107,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_gold_ingot",
+          "text": "Gold Ingot ￥50",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 222,
+          "y": 107,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_copper_ingot",
+          "text": "Copper Ingot ￥17",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 138,
+          "y": 125,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_log",
+          "text": "Log ￥0.1",
+          "isUndecorated": false,
+          "onClick": "ETCExchangeButton",
+          "width": 76,
+          "height": 16,
+          "x": 222,
+          "y": 125,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

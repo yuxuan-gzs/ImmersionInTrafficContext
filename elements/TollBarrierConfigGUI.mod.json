@@ -1,0 +1,174 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 156,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_title",
+          "text": {
+            "fixedValue": "Toll Barrier Settings"
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_duration",
+          "text": {
+            "fixedValue": "Open time (seconds)"
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 67,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "10",
+          "name": "duration",
+          "width": 62,
+          "height": 18,
+          "x": 138,
+          "y": 77,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_price",
+          "text": {
+            "fixedValue": "Price per block (￥)"
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 101,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "0.02",
+          "name": "price",
+          "width": 62,
+          "height": 18,
+          "x": 138,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hint",
+          "text": {
+            "fixedValue": "1 - 3600"
+          },
+          "color": {
+            "value": -8355712,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 206,
+          "y": 77,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_length",
+          "text": {
+            "fixedValue": "Arm length (blocks)"
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 138,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "3.5",
+          "name": "length",
+          "width": 62,
+          "height": 18,
+          "x": 138,
+          "y": 145,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_length_hint",
+          "text": {
+            "fixedValue": "1.0 - 7.0"
+          },
+          "color": {
+            "value": -8355712,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 206,
+          "y": 145,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_save",
+          "text": "Save",
+          "isUndecorated": false,
+          "onClick": "TollBarrierConfigSave",
+          "width": 160,
+          "height": 20,
+          "x": 138,
+          "y": 167,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

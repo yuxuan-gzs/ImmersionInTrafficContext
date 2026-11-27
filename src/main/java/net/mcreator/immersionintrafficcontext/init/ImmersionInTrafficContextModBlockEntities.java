@@ -1,6 +1,6 @@
 /*
- *    MCreator note: This file will be REGENERATED on each build.
- */
+*    MCreator note: This file will be REGENERATED on each build.
+*/
 package net.mcreator.immersionintrafficcontext.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -32,8 +32,9 @@ public class ImmersionInTrafficContextModBlockEntities {
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<IndustrialCapsicumBlockEntity>> INDUSTRIAL_CAPSICUM = register("industrial_capsicum", ImmersionInTrafficContextModBlocks.INDUSTRIAL_CAPSICUM,
 			IndustrialCapsicumBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<TrafficLightsBlockEntity>> TRAFFIC_LIGHTS = register("traffic_lights", ImmersionInTrafficContextModBlocks.TRAFFIC_LIGHTS, TrafficLightsBlockEntity::new);
-
 	// Start of user code block custom block entities
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<TollBarrierBlockEntity>> TOLL_BARRIER = register("toll_barrier", ImmersionInTrafficContextModBlocks.TOLL_BARRIER, TollBarrierBlockEntity::new);
+
 	// End of user code block custom block entities
 	private static <T extends BlockEntity> DeferredHolder<BlockEntityType<?>, BlockEntityType<T>> register(String registryname, DeferredHolder<Block, Block> block, BlockEntityType.BlockEntitySupplier<T> supplier) {
 		return REGISTRY.register(registryname, () -> BlockEntityType.Builder.of(supplier, block.get()).build(null));

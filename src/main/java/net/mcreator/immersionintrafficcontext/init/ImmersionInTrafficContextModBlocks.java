@@ -1,6 +1,6 @@
 /*
- *    MCreator note: This file will be REGENERATED on each build.
- */
+*    MCreator note: This file will be REGENERATED on each build.
+*/
 package net.mcreator.immersionintrafficcontext.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -56,6 +56,7 @@ public class ImmersionInTrafficContextModBlocks {
 	public static final DeferredBlock<Block> TRAFFIC_SIGNAL_POLE_II;
 	public static final DeferredBlock<Block> TRAFFIC_SIGNAL_POLE_I_AND_II;
 	public static final DeferredBlock<Block> WHITE_CONCRETE_HALF_BRICK;
+	public static final DeferredBlock<Block> TOLL_BARRIER;
 	static {
 		PETROLEUM = REGISTRY.register("petroleum", PetroleumBlock::new);
 		ASPHALT_MIXING_PLANT = REGISTRY.register("asphalt_mixing_plant", AsphaltMixingPlantBlock::new);
@@ -100,7 +101,9 @@ public class ImmersionInTrafficContextModBlocks {
 		TRAFFIC_SIGNAL_POLE_II = REGISTRY.register("traffic_signal_pole_ii", TrafficSignalPoleIIBlock::new);
 		TRAFFIC_SIGNAL_POLE_I_AND_II = REGISTRY.register("traffic_signal_pole_i_and_ii", TrafficSignalPoleIAndIIBlock::new);
 		WHITE_CONCRETE_HALF_BRICK = REGISTRY.register("white_concrete_half_brick", WhiteConcreteHalfBrickBlock::new);
+		TOLL_BARRIER = REGISTRY.register("toll_barrier", TollBarrierBlock::new);
 	}
 	// Start of user code block custom blocks
+	public static final DeferredBlock<Block> TOLL_BARRIER_ARM = REGISTRY.register("toll_barrier_arm", TollBarrierArmBlock::new);
 	// End of user code block custom blocks
 }

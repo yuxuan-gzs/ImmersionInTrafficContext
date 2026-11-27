@@ -77,5 +77,7 @@ public class ImmersionInTrafficContextModTabs {
 				tabData.accept(ImmersionInTrafficContextModItems.SIMPLE_CIRCUIT_COMPONENTS.get());
 				tabData.accept(ImmersionInTrafficContextModBlocks.WHITE_CONCRETE_HALF_BRICK.get().asItem());
 				tabData.accept(ImmersionInTrafficContextModItems.WRENCH.get());
+				tabData.accept(ImmersionInTrafficContextModBlocks.TOLL_BARRIER.get().asItem());
+				tabData.accept(ImmersionInTrafficContextModItems.ETC.get());
 			}).withSearchBar().build());
 }

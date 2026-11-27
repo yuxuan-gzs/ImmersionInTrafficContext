@@ -1,0 +1,7 @@
+{
+  "loader": "neoforge:obj",
+  "model": "immersion_in_traffic_context:models/block/toll_barrier_arm.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true
+}

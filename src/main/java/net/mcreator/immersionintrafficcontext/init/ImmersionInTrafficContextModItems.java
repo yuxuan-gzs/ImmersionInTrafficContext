@@ -87,6 +87,8 @@ public class ImmersionInTrafficContextModItems {
 	public static final DeferredItem<Item> SIMPLE_CIRCUIT_COMPONENTS;
 	public static final DeferredItem<Item> WHITE_CONCRETE_HALF_BRICK;
 	public static final DeferredItem<Item> WRENCH;
+	public static final DeferredItem<Item> TOLL_BARRIER;
+	public static final DeferredItem<Item> ETC;
 	static {
 		PETROLEUM_BUCKET = REGISTRY.register("petroleum_bucket", PetroleumItem::new);
 		WASTE = REGISTRY.register("waste", WasteItem::new);
@@ -150,6 +152,8 @@ public class ImmersionInTrafficContextModItems {
 		SIMPLE_CIRCUIT_COMPONENTS = REGISTRY.register("simple_circuit_components", SimpleCircuitComponentsItem::new);
 		WHITE_CONCRETE_HALF_BRICK = block(ImmersionInTrafficContextModBlocks.WHITE_CONCRETE_HALF_BRICK);
 		WRENCH = REGISTRY.register("wrench", WrenchItem::new);
+		TOLL_BARRIER = block(ImmersionInTrafficContextModBlocks.TOLL_BARRIER);
+		ETC = REGISTRY.register("etc", ETCItem::new);
 	}
 
 	// Start of user code block custom items

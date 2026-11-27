@@ -34,6 +34,8 @@ public class ImmersionInTrafficContextModMenus {
 	public static final DeferredHolder<MenuType<?>, MenuType<Itc3Menu>> ITC_3 = REGISTRY.register("itc_3", () -> IMenuTypeExtension.create(Itc3Menu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<TrafficLightMenu>> TRAFFIC_LIGHT = REGISTRY.register("traffic_light", () -> IMenuTypeExtension.create(TrafficLightMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<Itc4Menu>> ITC_4 = REGISTRY.register("itc_4", () -> IMenuTypeExtension.create(Itc4Menu::new));
+	public static final DeferredHolder<MenuType<?>, MenuType<ETCExchangeGUIMenu>> ETC_EXCHANGE_GUI = REGISTRY.register("etc_exchange_gui", () -> IMenuTypeExtension.create(ETCExchangeGUIMenu::new));
+	public static final DeferredHolder<MenuType<?>, MenuType<TollBarrierConfigGUIMenu>> TOLL_BARRIER_CONFIG_GUI = REGISTRY.register("toll_barrier_config_gui", () -> IMenuTypeExtension.create(TollBarrierConfigGUIMenu::new));
 
 	public interface MenuAccessor {
 		Map<String, Object> getMenuState();
