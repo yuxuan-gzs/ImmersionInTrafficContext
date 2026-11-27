@@ -6925,45 +6925,6 @@
       "path": "~/toolbarrier"
     },
     {
-      "name": "WrenchYouJiFangKuaiShiFangKuaiDeWeiZhi",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "wrench_you_ji_fang_kuai_shi_fang_kuai_de_wei_zhi",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "itemstack",
-            "type": "itemstack"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/WrenchYouJiFangKuaiShiFangKuaiDeWeiZhiProcedure.java"
-        ]
-      },
-      "path": "~/1"
-    },
-    {
       "name": "ETCExchangeGUI",
       "type": "gui",
       "compiles": true,
@@ -7051,6 +7012,20 @@
         ]
       },
       "path": "~/toolbarrier"
+    },
+    {
+      "name": "WrenchYouJiFangKuaiShiFangKuaiDeWeiZhi",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrench_you_ji_fang_kuai_shi_fang_kuai_de_wei_zhi",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/immersionintrafficcontext/procedures/WrenchYouJiFangKuaiShiFangKuaiDeWeiZhiProcedure.java"
+        ]
+      },
+      "path": "~/1"
     }
   ],
   "variable_elements": [
@@ -7263,7 +7238,7 @@
       "block.immersion_in_traffic_context.u_turn_asphalt_pavement_block": "U Turn Asphalt Pavement Block",
       "block.immersion_in_traffic_context.iron_drawer_cabinet": "Iron Drawer Cabinet",
       "gui.immersion_in_traffic_context.iron_drawer_cabinet_gui.label_iron_drawer_cabinet": "Iron Drawer Cabinet",
-      "gui.immersion_in_traffic_context.itc.label_crafting_recipe": "Crafting Recipe >",
+      "gui.immersion_in_traffic_context.itc.label_crafting_recipe": "Crafting Recipe \u003e",
       "block.immersion_in_traffic_context.liquid_bitumen": "Liquid Bitumen",
       "fluid.immersion_in_traffic_context.liquid_bitumen": "Liquid Bitumen",
       "fluid_type.immersion_in_traffic_context.liquid_bitumen": "Liquid Bitumen",
@@ -7284,7 +7259,7 @@
       "advancements.crude_oil.descr": "Crude Oil Discovered",
       "item.immersion_in_traffic_context.industrial_capsicum_1": "Industrial Capsicum",
       "item.immersion_in_traffic_context.iron_can": "Iron Can",
-      "gui.immersion_in_traffic_context.itcit.tooltip_coal": "coal >= 10",
+      "gui.immersion_in_traffic_context.itcit.tooltip_coal": "coal \u003e\u003d 10",
       "gui.immersion_in_traffic_context.itcit.tooltip_hammer": "hammer",
       "advancements.coal_hog.descr": "craft industrial furnace",
       "advancements.coal_hog.title": "Coal hog",
@@ -7316,19 +7291,19 @@
       "gui.immersion_in_traffic_context.itc_1.label_intrafficcontext": "InTrafficContext",
       "gui.immersion_in_traffic_context.itc_1.label_yuxuangzsimmersionintrafficcon": "yuxuan-gzs/Immersion",
       "gui.immersion_in_traffic_context.itc_1.label_httpsifdiannetayuxuan_z100": "https://ifdian.net/",
-      "gui.immersion_in_traffic_context.itc_1.label_back": "< back",
+      "gui.immersion_in_traffic_context.itc_1.label_back": "\u003c back",
       "gui.immersion_in_traffic_context.itc_1.label_httpsgithubcomyuxuangzsim": "https://github.com/",
       "gui.immersion_in_traffic_context.itc_1.label_donation_links": "Donation links:",
       "gui.immersion_in_traffic_context.itc_1.label_open_source_license": "open source license",
-      "gui.immersion_in_traffic_context.itc.label_about": "about itc >",
-      "gui.immersion_in_traffic_context.itc_2.label_industrial_furnace": "Industrial Furnace >",
-      "gui.immersion_in_traffic_context.itc_2.label_back": "< back",
-      "gui.immersion_in_traffic_context.itc.label_machine_manual": "Machine manual >",
+      "gui.immersion_in_traffic_context.itc.label_about": "about itc \u003e",
+      "gui.immersion_in_traffic_context.itc_2.label_industrial_furnace": "Industrial Furnace \u003e",
+      "gui.immersion_in_traffic_context.itc_2.label_back": "\u003c back",
+      "gui.immersion_in_traffic_context.itc.label_machine_manual": "Machine manual \u003e",
       "gui.immersion_in_traffic_context.itc_3.label_main_unit_on_any": "main unit on any side,",
       "gui.immersion_in_traffic_context.itc_3.label_it_becomes_operational": "it becomes operational.",
       "gui.immersion_in_traffic_context.itc_3.label_at_the_center_and_a": "at the center and a",
       "gui.immersion_in_traffic_context.itc_3.label_industrial_furnace_has_a_3x3_str": "Industrial Furnace has",
-      "gui.immersion_in_traffic_context.itc_3.label_back": "< back",
+      "gui.immersion_in_traffic_context.itc_3.label_back": "\u003c back",
       "gui.immersion_in_traffic_context.itc_3.label_after_placing_a_tank": "After placing a tank",
       "gui.immersion_in_traffic_context.industrial_furnace_user_manual_gui.label_empty": "⇒",
       "gui.immersion_in_traffic_context.itc_3.label_a_3x3x3_structure": "a 3×3×3 structure. ",
@@ -7360,8 +7335,8 @@
       "gui.immersion_in_traffic_context.traffic_light.label_o2": "o",
       "gui.immersion_in_traffic_context.traffic_light.yell_prefix": "",
       "gui.immersion_in_traffic_context.traffic_light.red_suffix": "",
-      "gui.immersion_in_traffic_context.traffic_light.label_empty3": "<",
-      "gui.immersion_in_traffic_context.traffic_light.label_empty2": "<",
+      "gui.immersion_in_traffic_context.traffic_light.label_empty3": "\u003c",
+      "gui.immersion_in_traffic_context.traffic_light.label_empty2": "\u003c",
       "gui.immersion_in_traffic_context.traffic_light.label_o1": "o",
       "gui.immersion_in_traffic_context.traffic_light.yell_1": "",
       "gui.immersion_in_traffic_context.traffic_light.label_custom": "Custom",
@@ -7382,9 +7357,9 @@
       "gui.immersion_in_traffic_context.traffic_light.red": "30",
       "gui.immersion_in_traffic_context.traffic_light.yell": "3",
       "gui.immersion_in_traffic_context.traffic_light.button_save_custom_settings": "Save Custom Settings",
-      "gui.immersion_in_traffic_context.itc_2.label_traffic_lights": "Traffic Lights >",
-      "gui.immersion_in_traffic_context.itc_4.label_back": "< back",
-      "gui.immersion_in_traffic_context.itc_4.label_industrial_furnace": "Industrial Furnace >",
+      "gui.immersion_in_traffic_context.itc_2.label_traffic_lights": "Traffic Lights \u003e",
+      "gui.immersion_in_traffic_context.itc_4.label_back": "\u003c back",
+      "gui.immersion_in_traffic_context.itc_4.label_industrial_furnace": "Industrial Furnace \u003e",
       "gui.immersion_in_traffic_context.itc_4.label_traffic_lights": "Traffic Lights ?",
       "gui.immersion_in_traffic_context.itc_4.label_to_open_the_traffic_lights_confi": "to open the Traffic ",
       "gui.immersion_in_traffic_context.itc_4.label_how_to_configure_traffic_lights": "How to Configure ",
@@ -7423,7 +7398,7 @@
       "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_hint": "1 - 3600",
       "gui.immersion_in_traffic_context.toll_barrier_config_gui.button_save": "Save",
       "message.immersion_in_traffic_context.etc.entered": "Entry recorded at %s, arm open for %s s, no charge this time",
-      "message.immersion_in_traffic_context.etc.paid": "Toll ￥%s (distance %s blocks x ￥%s = ￥%s, time %s s = ￥%s), balance ￥%s",
+      "message.immersion_in_traffic_context.etc.paid": "Toll ￥%s (distance %s blocks x ￥%s \u003d ￥%s, time %s s \u003d ￥%s), balance ￥%s",
       "message.immersion_in_traffic_context.etc.insufficient": "Not enough money: ￥%s needed, the card holds ￥%s",
       "message.immersion_in_traffic_context.etc.samebarrier": "Cannot settle at the same barrier, drive to another one",
       "message.immersion_in_traffic_context.etc.norecord": "No entry record on this ETC, status was reset",
@@ -7432,7 +7407,9 @@
       "message.immersion_in_traffic_context.config.saved": "Saved: %s s open time, ￥%s per block, arm %s blocks",
       "block.immersion_in_traffic_context.toll_barrier_arm": "Toll Barrier Arm Segment",
       "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length": "Arm length (blocks)",
-      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length_hint": "1.0 - 7.0"
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length_hint": "1.0 - 7.0",
+      "raffic_lights_block_meiyoujihuoshi": "Initialize the state using Wrench.",
+      "block.immersion_in_traffic_context.traffic_lights_block_cswcshi": "Initialization successful."
     },
     "zh_cn": {
       "item.immersion_in_traffic_context.asphalt": "沥青",
@@ -7464,10 +7441,10 @@
       "block.immersion_in_traffic_context.right_turn_asphalt_pavement_block": "右转沥青路面块",
       "gui.immersion_in_traffic_context.itc.label_immersion_in_traffic_context": "沉浸交通道路",
       "gui.immersion_in_traffic_context.itc.pagination": "1",
-      "gui.immersion_in_traffic_context.itc.label_about": "关于itc >",
+      "gui.immersion_in_traffic_context.itc.label_about": "关于itc \u003e",
       "gui.immersion_in_traffic_context.itc.label_context": "",
-      "gui.immersion_in_traffic_context.itc.label_crafting_recipe": "合成表 >",
-      "gui.immersion_in_traffic_context.itc.label_machine_manual": "机器手册 >",
+      "gui.immersion_in_traffic_context.itc.label_crafting_recipe": "合成表 \u003e",
+      "gui.immersion_in_traffic_context.itc.label_machine_manual": "机器手册 \u003e",
       "advancements.highway_engineering.descr": "道路工程",
       "advancements.highway_engineering.title": "道路工程",
       "block.immersion_in_traffic_context.asphalt_pavement_blocks_for_left_and_right_turns": "左右转沥青道路块",
@@ -7528,16 +7505,16 @@
       "gui.immersion_in_traffic_context.itc_1.label_intrafficcontext": "沉浸交通",
       "gui.immersion_in_traffic_context.itc_1.label_yuxuangzsimmersionintrafficcon": "yuxuan-gzs/Immersion",
       "gui.immersion_in_traffic_context.itc_1.label_httpsifdiannetayuxuan_z100": "https://ifdian.net/",
-      "gui.immersion_in_traffic_context.itc_1.label_back": "< 返回",
+      "gui.immersion_in_traffic_context.itc_1.label_back": "\u003c 返回",
       "gui.immersion_in_traffic_context.itc_1.label_httpsgithubcomyuxuangzsim": "https://github.com/",
       "gui.immersion_in_traffic_context.itc_1.label_donation_links": "捐赠链接：",
       "gui.immersion_in_traffic_context.itc_1.label_open_source_license": "开源许可证",
-      "gui.immersion_in_traffic_context.itc_2.label_industrial_furnace": "              工业熔炉 >",
-      "gui.immersion_in_traffic_context.itc_2.label_back": "< 返回",
+      "gui.immersion_in_traffic_context.itc_2.label_industrial_furnace": "              工业熔炉 \u003e",
+      "gui.immersion_in_traffic_context.itc_2.label_back": "\u003c 返回",
       "gui.immersion_in_traffic_context.itc_3.label_main_unit_on_any": "主机可置于任意一侧",
       "gui.immersion_in_traffic_context.itc_3.label_at_the_center_and_a": "将主机放在中心，",
       "gui.immersion_in_traffic_context.itc_3.label_industrial_furnace_has_a_3x3_str": "工业熔炉拥有",
-      "gui.immersion_in_traffic_context.itc_3.label_back": "< 返回",
+      "gui.immersion_in_traffic_context.itc_3.label_back": "\u003c 返回",
       "gui.immersion_in_traffic_context.itc_3.label_after_placing_a_tank": "放置储罐后，",
       "gui.immersion_in_traffic_context.industrial_furnace_user_manual_gui.label_empty": "⇒",
       "gui.immersion_in_traffic_context.itc_3.label_a_3x3x3_structure": "一个 3×3×3 结构",
@@ -7569,8 +7546,8 @@
       "gui.immersion_in_traffic_context.traffic_light.label_o2": "o",
       "gui.immersion_in_traffic_context.traffic_light.yell_prefix": "",
       "gui.immersion_in_traffic_context.traffic_light.red_suffix": "",
-      "gui.immersion_in_traffic_context.traffic_light.label_empty3": "<",
-      "gui.immersion_in_traffic_context.traffic_light.label_empty2": "<",
+      "gui.immersion_in_traffic_context.traffic_light.label_empty3": "\u003c",
+      "gui.immersion_in_traffic_context.traffic_light.label_empty2": "\u003c",
       "gui.immersion_in_traffic_context.traffic_light.label_o1": "o",
       "gui.immersion_in_traffic_context.traffic_light.yell_1": "",
       "gui.immersion_in_traffic_context.traffic_light.label_custom": "自定义",
@@ -7591,9 +7568,9 @@
       "gui.immersion_in_traffic_context.traffic_light.red": "30",
       "gui.immersion_in_traffic_context.traffic_light.yell": "3",
       "gui.immersion_in_traffic_context.traffic_light.button_save_custom_settings": "保存自定义更改",
-      "gui.immersion_in_traffic_context.itc_2.label_traffic_lights": "           红绿灯 >",
-      "gui.immersion_in_traffic_context.itc_4.label_back": "< 返回",
-      "gui.immersion_in_traffic_context.itc_4.label_industrial_furnace": "           工业熔炉 > ",
+      "gui.immersion_in_traffic_context.itc_2.label_traffic_lights": "           红绿灯 \u003e",
+      "gui.immersion_in_traffic_context.itc_4.label_back": "\u003c 返回",
+      "gui.immersion_in_traffic_context.itc_4.label_industrial_furnace": "           工业熔炉 \u003e ",
       "gui.immersion_in_traffic_context.itc_4.label_traffic_lights": "",
       "gui.immersion_in_traffic_context.itc_4.label_to_open_the_traffic_lights_confi": "想要打开红绿灯的配置界面，需",
       "gui.immersion_in_traffic_context.itc_4.label_how_to_configure_traffic_lights": "如何配置红绿灯 ？",
@@ -7632,7 +7609,7 @@
       "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_hint": "1 ~ 3600",
       "gui.immersion_in_traffic_context.toll_barrier_config_gui.button_save": "保存",
       "message.immersion_in_traffic_context.etc.entered": "已记录入口 %s，开杆 %s 秒，本次不扣费",
-      "message.immersion_in_traffic_context.etc.paid": "通行费 ￥%s（距离 %s 格 × ￥%s = ￥%s，时长 %s 秒 = ￥%s），余额 ￥%s",
+      "message.immersion_in_traffic_context.etc.paid": "通行费 ￥%s（距离 %s 格 × ￥%s \u003d ￥%s，时长 %s 秒 \u003d ￥%s），余额 ￥%s",
       "message.immersion_in_traffic_context.etc.insufficient": "余额不足：本次需 ￥%s，卡内 ￥%s",
       "message.immersion_in_traffic_context.etc.samebarrier": "不能在同一根升降杆结算，请驶向另一根",
       "message.immersion_in_traffic_context.etc.norecord": "ETC 中没有入口记录，状态已重置",
@@ -7641,7 +7618,9 @@
       "message.immersion_in_traffic_context.config.saved": "已保存：开杆 %s 秒，单价 ￥%s/格，杆长 %s 格",
       "block.immersion_in_traffic_context.toll_barrier_arm": "升降杆臂段",
       "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length": "杆长（格）",
-      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length_hint": "1.0 ~ 7.0"
+      "gui.immersion_in_traffic_context.toll_barrier_config_gui.label_length_hint": "1.0 ~ 7.0",
+      "raffic_lights_block_meiyoujihuoshi": "使用扳手初始化状态",
+      "block.immersion_in_traffic_context.traffic_lights_block_cswcshi": "初始化成功"
     }
   },
   "metadata": {
@@ -7729,8 +7708,8 @@
   "workspaceSettings": {
     "modid": "immersion_in_traffic_context",
     "modName": "ImmersionInTrafficContext",
-    "version": "1.21.1.4.1.0-1beta",
-    "description": "Adds customizable barriers & asphalt roads (+30% speed!). Design unique streets, works with/without Ultimate Car Mod. Survival recipes included. Build realistic traffic systems!",
+    "version": "1.21.1.4.1.1",
+    "description": "Adds customizable barriers \u0026 asphalt roads (+30% speed!). Design unique streets, works with/without Ultimate Car Mod. Survival recipes included. Build realistic traffic systems!",
     "author": "yuxuan",
     "websiteURL": "https://center.mcmod.cn/1095763/#/home/",
     "license": "GNU General Public License version 3 (GPLv3)",
